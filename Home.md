@@ -62,6 +62,35 @@ Welcome to the 44643Sec04Team10Spring2024FinalProject wiki!
 * It navigates to the Advice & tips page by tapping the content advise & tips and can return to home page with the back button
 
 
+# **Sprint 1:**
+* Naveen Reddy Venna:
+1.      > Examined the project requirements.
+1.      > Looked for initiatives that could be put into action.
+1.      > Generalize and allocate the many project-related roles and responsibilities within a team for the upcoming sprint.
+* Venkateswara Rao Gude:
+1.      > Examined the project requirements.
+1.      > Evaluating the people who are seeking loans.
+1.      > Exploring the required data related to the project.
+* Navyasree Sriperumbudoor:
+1.      > Examined the project requirements.
+1.      > We will design and evaluate a few fundamental components.
+1.      > About UI design and implementation.
+
+
+# **Sprint 2:**
+* Naveen Reddy Venna:
+1.      > Selecting the required data which is apt for the project.
+1.      > Gathering the required data about an individual's debt information.
+1.      > Divided the UI into categories related to the project.
+* Venkateswara Rao Gude:
+1.      > Analyzing the interests amounts and their dues for each and every client.
+1.      > Aim to analyze the dataset to determine eligibility for loan amounts and interest rates.
+1.      > Aim to analyze and organizing database models based on the information obtained from users.
+* Navyasree Sriperumbudoor:
+1.      > Aim to actively engage in practical exercises related to the development of the front-end components.
+1.      > Exploring visualization tools that are relevant to the project.
+1.      > We will create and analyze some basic front end part.
+
 # **Sprint 3:**
 * Naveen Reddy Venna:
 1.    > First Commit - Created the auto layout for the first UI screen by adding all the required labels, text fields, buttons from library.
