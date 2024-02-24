@@ -64,9 +64,9 @@ Welcome to the 44643Sec04Team10Spring2024FinalProject wiki!
 
 # **Sprint 3:**
 * Naveen Reddy Venna:
-   > First Commit - Created the auto layout for the first UI screen by adding all the required labels, text fields, buttons from library.
-   > Second Commit - Created the auto layout for the second UI screen by adding all the required labels, text fields, buttons from library.
-   > Third Commit - Created the constraints for the third UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
+1.    > First Commit - Created the auto layout for the first UI screen by adding all the required labels, text fields, buttons from library.
+1.    > Second Commit - Created the auto layout for the second UI screen by adding all the required labels, text fields, buttons from library.
+1.    > Third Commit - Created the constraints for the third UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
 * Venkateswara Rao Gude:
    > First Commit - Created the constraints for the first UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
    > Second Commit - Created the constraints for the second UI screen stack views, labels, text fields by drag & drop also modifying the priority 
