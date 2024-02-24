@@ -62,20 +62,20 @@ Welcome to the 44643Sec04Team10Spring2024FinalProject wiki!
 * It navigates to the Advice & tips page by tapping the content advise & tips and can return to home page with the back button
 
 
-#** Sprint 3:**
+# **Sprint 3:**
 * Naveen Reddy Venna:
- *  > First Commit - Created the auto layout for the first UI screen by adding all the required labels, text fields, buttons from library.
-*   > Second Commit - Created the auto layout for the second UI screen by adding all the required labels, text fields, buttons from library.
-*   > Third Commit - Created the constraints for the third UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
+   > First Commit - Created the auto layout for the first UI screen by adding all the required labels, text fields, buttons from library.
+   > Second Commit - Created the auto layout for the second UI screen by adding all the required labels, text fields, buttons from library.
+   > Third Commit - Created the constraints for the third UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
 * Venkateswara Rao Gude:
- *  > First Commit - Created the constraints for the first UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
-*   > Second Commit - Created the constraints for the second UI screen stack views, labels, text fields by drag & drop also modifying the priority 
-      values.
-*   > Third Commit  - Created the auto layout for the third UI screen by adding all the required labels, text fields, buttons from library.
+   > First Commit - Created the constraints for the first UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
+   > Second Commit - Created the constraints for the second UI screen stack views, labels, text fields by drag & drop also modifying the priority 
+                     values.
+   > Third Commit  - Created the auto layout for the third UI screen by adding all the required labels, text fields, buttons from library.
 * Navyasree Sriperumbudoor:
- *  > First Commit - Created coco touch class called DebtVC and its outlets for stack views, text fields, buttons etc.
-*   > Second Commit - Created coco touch class called DebtsignupVC and its outlets for stack views, text fields, buttons etc.
-*   > Third Commit - Created coco touch class called DebtmanagementVC and its outlets for stack views, text fields, buttons etc. 
+   > First Commit - Created coco touch class called DebtVC and its outlets for stack views, text fields, buttons etc.
+   > Second Commit - Created coco touch class called DebtsignupVC and its outlets for stack views, text fields, buttons etc.
+   > Third Commit - Created coco touch class called DebtmanagementVC and its outlets for stack views, text fields, buttons etc. 
 
 
 
