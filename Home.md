@@ -70,7 +70,7 @@ Welcome to the 44643Sec04Team10Spring2024FinalProject wiki!
 * Venkateswara Rao Gude:
 1.    > First Commit - Created the constraints for the first UI screen stack views, labels, text fields by drag & drop also modifying the priority values.
 1.    > Second Commit - Created the constraints for the second UI screen stack views, labels, text fields by drag & drop also modifying the priority 
-1.                      values.
+                     values.
 1.    > Third Commit  - Created the auto layout for the third UI screen by adding all the required labels, text fields, buttons from library.
 * Navyasree Sriperumbudoor:
 1.    > First Commit - Created coco touch class called DebtVC and its outlets for stack views, text fields, buttons etc.
